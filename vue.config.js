@@ -3,9 +3,6 @@ module.exports = {
     ? '/night-trips/'
     : '/',
   pages: {
-    index: {
-      entry: 'src/main.js',
-      title: 'Night Trips'
-    }
+    index: 'src/main.js'
   }
 }
