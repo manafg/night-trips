@@ -1,5 +1,3 @@
-# Majed AL Futim Task @manafg
-
 ## Project setup
 ```
 npm install
