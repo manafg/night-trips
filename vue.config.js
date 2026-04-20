@@ -1,7 +1,5 @@
 module.exports = {
-  publicPath: process.env.NODE_ENV === 'production'
-    ? '/night-trips/'
-    : '/',
+  publicPath: '/',
   pages: {
     index: 'src/main.js'
   }
